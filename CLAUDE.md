@@ -1,9 +1,10 @@
-# Gut Check — Project Briefing for Claude
+# The Encopresis Tracker — Project Briefing for Claude
 
 Read this at the start of every session. It explains what this app is, who it's for, and how to work with me.
 
 ## What this app is
-- **Gut Check — Bowel Health Tracker for Kids.** A mobile app that helps parents track a child's bowel health, built to support structured bowel-retraining protocols (e.g. the MOP protocol) that a child's doctor has prescribed.
+- **The Encopresis Tracker — Bowel Health Tracker for Kids.** A mobile app that helps parents track a child's bowel health, built to support structured bowel-retraining protocols (e.g. the MOP protocol) that a child's doctor has prescribed.
+- **Names:** the store listing name is "The Encopresis Tracker"; the on-device name is "Enco Tracker", set in `frontend/app.json`. These are deliberately different. ("Gut Check" is an old name — it survives only in an example snippet in `SECURITY-AUDIT.md`.)
 - **Who uses it:** tired, busy parents, often logging one-handed at 7am. Every screen should be fast, simple, and calm.
 - **Who it must earn trust from:** pediatricians and GI specialists. Tone is clinical and credible, never cutesy. The app is a companion to the doctor, never a replacement — no diagnosis, no medical advice.
 - **Owner:** Fiona. Smart, not a programmer. Learning as she goes.
@@ -12,7 +13,7 @@ Read this at the start of every session. It explains what this app is, who it's 
 - Expo / React Native (Expo SDK 54), published to both iOS (App Store) and Android (Google Play).
 - All data is stored **on the device only**. The old shared backend was removed on purpose.
 - Includes a CSV export so parents can share logs with their child's doctor.
-- Pricing: free download with a one-time $9.99 USD in-app purchase to unlock.
+- Pricing: free, with **no in-app purchase in the build**. There is no purchase library in `frontend/package.json`, and `STORE-LISTING-ANDROID.md` declares "In-app purchases: No" to Google Play. A one-time $9.99 USD unlock was the earlier plan; if it comes back it is a new thing to build, not an existing setup to adjust.
 - If anything in this section doesn't match the code, tell Fiona and update this file.
 
 ## Current status
